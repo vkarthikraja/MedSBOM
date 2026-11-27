@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "medsbom"
-version = "0.1.0"
+version = "0.1.1"
 description = "Open-source FDA/IEC-62304 compliance layer for medical device SBOMs"
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -53,10 +53,10 @@ postgres = [
 medsbom = "medsbom.cli.main:app"
 
 [project.urls]
-Homepage = "https://github.com/medsbom/medsbom"
-Documentation = "https://github.com/medsbom/medsbom/tree/main/docs"
-Repository = "https://github.com/medsbom/medsbom"
-Issues = "https://github.com/medsbom/medsbom/issues"
+Homepage = "https://github.com/vkarthikraja/MedSBOM"
+Documentation = "https://github.com/vkarthikraja/MedSBOM/blob/main/README.md"
+Repository = "https://github.com/vkarthikraja/MedSBOM"
+Issues = "https://github.com/vkarthikraja/MedSBOM/issues"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

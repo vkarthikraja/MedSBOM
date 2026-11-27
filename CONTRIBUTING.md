@@ -11,7 +11,7 @@ Thank you for your interest in contributing to MedSBOM! This project helps medic
 ### Setup
 
 ```bash
-git clone https://github.com/medsbom/medsbom.git
+git clone https://github.com/vkarthikraja/MedSBOM.git
 cd medsbom
 python -m venv .venv
 source .venv/bin/activate  # or .venv\Scripts\activate on Windows

@@ -3,4 +3,4 @@
 
 """MedSBOM — Open-source FDA/IEC-62304 compliance layer for medical device SBOMs."""
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"

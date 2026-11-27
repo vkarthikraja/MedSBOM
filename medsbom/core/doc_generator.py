@@ -12,6 +12,7 @@ from typing import Any
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from medsbom import __version__
 from medsbom.core.models import REGULATORY_DISCLAIMER, ComponentResult, RiskLevel, SBOMScan
 
 logger = logging.getLogger(__name__)
@@ -37,6 +38,7 @@ class DocGenerator:
             lstrip_blocks=True,
         )
         self._env.globals["disclaimer"] = REGULATORY_DISCLAIMER
+        self._env.globals["medsbom_version"] = __version__
         self._env.globals["now"] = lambda: datetime.now(UTC)
 
     def generate_fda_summary(self, scan: SBOMScan, **extra: Any) -> str:

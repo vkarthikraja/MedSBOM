@@ -4,14 +4,14 @@
 
 **Open-source FDA/IEC-62304 compliance layer for medical device SBOMs**
 
-[![CI](https://github.com/medsbom/medsbom/actions/workflows/ci.yml/badge.svg)](https://github.com/medsbom/medsbom/actions/workflows/ci.yml)
+[![CI](https://github.com/vkarthikraja/MedSBOM/actions/workflows/ci.yml/badge.svg)](https://github.com/vkarthikraja/MedSBOM/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/medsbom)](https://pypi.org/project/medsbom/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/vkarthikraja/MedSBOM/blob/main/LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 
 *Turn raw SBOM scans into FDA-submission-ready documentation in seconds, not weeks.*
 
-[Quick Start](#quick-start) • [Examples](examples/) • [API Docs](#api) • [Contributing](CONTRIBUTING.md) • [Sponsor](#sponsor)
+[Quick Start](#quick-start) • [Examples](https://github.com/vkarthikraja/MedSBOM/tree/main/examples) • [API Docs](#api) • [Contributing](https://github.com/vkarthikraja/MedSBOM/blob/main/CONTRIBUTING.md)
 
 </div>
 
@@ -164,7 +164,7 @@ medsbom/
 
 ## Contributing
 
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+We welcome contributions! See [CONTRIBUTING.md](https://github.com/vkarthikraja/MedSBOM/blob/main/CONTRIBUTING.md) for guidelines.
 
 Especially welcome:
 - Regulatory template improvements (FDA, IEC 62304, ISO 14971, EU MDR)
@@ -172,19 +172,11 @@ Especially welcome:
 - Integration with more scanners
 - Translations of templates
 
-## Sponsor
-
-MedSBOM is free and open source. If it saves your team time and money, consider supporting development:
-
-- **[GitHub Sponsors](https://github.com/sponsors/medsbom)** — Monthly or one-time support
-- **[Open Collective](https://opencollective.com/medsbom)** — Transparent community funding
-- **[Buy Me a Coffee](https://www.buymeacoffee.com/medsbom)** — Quick one-time tips
-
 For enterprise support contracts or custom template development, open an issue or email the maintainers.
 
 ## License
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+Apache License 2.0 — see [LICENSE](https://github.com/vkarthikraja/MedSBOM/blob/main/LICENSE).
 
 Chosen specifically for medical device companies: permissive, includes patent grant, no copyleft concerns for proprietary firmware integration.
 
@@ -194,6 +186,6 @@ Chosen specifically for medical device companies: permissive, includes patent gr
 
 **Built for the medical device community. Free forever.**
 
-*If MedSBOM helps your team, [star the repo](https://github.com/medsbom/medsbom) and tell your colleagues.*
+*If MedSBOM helps your team, [star the repo](https://github.com/vkarthikraja/MedSBOM) and tell your colleagues.*
 
 </div>

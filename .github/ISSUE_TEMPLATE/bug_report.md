@@ -21,7 +21,7 @@ What you expected to happen.
 **Environment:**
 - OS: [e.g., Ubuntu 24.04]
 - Python version: [e.g., 3.12.4]
-- MedSBOM version: [e.g., 0.1.0]
+- MedSBOM version: [e.g., 0.1.1]
 - SBOM format: [CycloneDX / SPDX]
 - Source tool: [Syft / Trivy / other]
 
